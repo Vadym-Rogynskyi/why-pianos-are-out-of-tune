@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why Pianos Are Out of Tune</title>
+<meta name="description" content="Every piano is slightly wrong, on purpose. Play the notes and hear the leftover crumb that musicians have argued about for 2,500 years.">
+<meta property="og:title" content="Why Pianos Are Out of Tune">
+<meta property="og:description" content="Every piano is slightly wrong, on purpose. Play the notes and hear the leftover crumb that musicians have argued about for 2,500 years.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/why-pianos-are-out-of-tune/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/why-pianos-are-out-of-tune/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#23395B">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Every piano is a little bit wrong</h1><p>Not badly made. Wrong on purpose, by an amount agreed over centuries of arguing. Turn your sound on. The keyboard follows you down the page.</p></header><div class="k"><div class="tn" id="tn" aria-label="Tuning"></div><svg id="kb" viewBox="0 0 1000 190" preserveAspectRatio="none" role="group" aria-label="Keyboard"></svg></div><main><section><div><h2>Two notes agree</h2><p>Notes sound good together when their vibrations line up often. Double the speed and you get an octave, so similar we give both notes the same name. Three against two is a fifth, the start of a hundred fanfares.</p><div class="b"><button data-p="1,2">Octave, 2 to 1</button><button data-p="1,1.5">Fifth, 3 to 2</button><button data-p="1,1.25">Third, 5 to 4</button></div></div><div id="wv"></div></section><section class="y"><div><h2>Climb by fifths</h2><p>Start on C and go up a perfect fifth. Then another. After twelve of them you have touched every note on the piano and come back to C, seven octaves up.</p><p>Except you have not. Twelve perfect fifths land a little higher than seven perfect octaves. You have overshot by about a quarter of a semitone.</p><div class="b"><button id="up">Next fifth</button><button id="al">Climb all twelve</button><button id="cm">Hear the gap</button></div><p id="us" aria-live="polite" style="font-weight:600;margin-top:12px"></p></div><div id="sp"></div></section><section><div><h2>The crumb has a name</h2><p>It is called the Pythagorean comma. It is what is left because no power of 3 is ever equal to a power of 2. That is not a flaw in pianos. It is a flaw in arithmetic, and it is permanent.</p><p>So every tuning is a decision about where to sweep the crumb.</p></div><div style="font:400 clamp(26px,3.4vw,48px)/1.25 'Abril Fatface'">(3/2)¹² = 129.746…<br>2⁷ = 128<br>Left over: 1.0136</div></section><section class="r"><div><h2>Hide it, and it howls</h2><p>One old answer was to keep eleven fifths lovely and dump the mess into one that nobody would play. In quarter-comma meantone, common in the 1500s and 1600s, that last interval is so sour that musicians called it the wolf.</p><div class="b"><button data-w="good">A sweet fifth</button><button data-w="wolf">The wolf</button></div></div><div id="bt"></div></section><section><div><h2>Or spread it thin</h2><p>Equal temperament shaves every fifth by the same tiny sliver, two hundredths of a semitone. Now every key sounds the same, and none is perfect. Fifths are nearly pure. Thirds are noticeably wide, and you have heard them that way all your life.</p><div class="b"><button data-c="just">Pure chord</button><button data-c="equal">Piano chord</button></div><p style="margin-top:14px">Listen for a shimmer in the piano chord. In the pure one it stops, like a fan switching off.</p></div><div><label style="font-weight:600">Bring two notes together<input type="range" id="bz" min="-60" max="60" value="35"></label><div id="bs"></div><p id="bl" aria-live="polite" style="font-weight:600"></p><div class="b"><button id="bo">Play both notes</button></div></div></section><section class="y"><div><h2>What Bach actually said</h2><p>His Well-Tempered Clavier of 1722 visits all twenty-four keys. Well-tempered did not necessarily mean equal. It meant a tuning where every key was usable and each had its own flavor. Which one he used is still argued about.</p><p>Singers and string players, with no fixed keys, often drift toward pure intervals without noticing. Then the piano comes in, and everyone agrees to be slightly wrong together.</p></div><div id="cp"></div></section></main>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
